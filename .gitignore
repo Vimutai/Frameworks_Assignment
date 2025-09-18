@@ -1,0 +1,8 @@
+# Dataset folder
+data/
+
+# Virtual environment
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
